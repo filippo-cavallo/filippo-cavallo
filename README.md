@@ -12,7 +12,7 @@ class more_about_me:
     # Core skills
     skills = [
         "Python",
-        "HTML & CSS",
+        "HTML,CSS and JS",
         "MITM (Man-in-the-Middle) for Android app API reversing",
         "Basic Arduino Knowledge",
         "Web scraping",
@@ -23,11 +23,11 @@ class more_about_me:
     tools = [
         "VSCode", "Git", "GitHub", "Figma", 
         "Chrome/Firefox DevTools", "MitmProxy", 
-        "Burp Suite", "Android"
+        "Burp Suite", "Android","Basic C++ Knowledge", "Basic NI LabVIEW Knowledge"
     ]
 
     # Currently learning and improving
-    learning = ["C++", "NI LabVIEW"]
+    learning = ["React"]
 
     # Hobbies and personal interests
     hobbies = [
@@ -39,7 +39,7 @@ class more_about_me:
 
 ```
 
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=29irii69rkv0e6lpia8scn9fw&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&bar_color=be3ec1&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=29irii69rkv0e6lpia8scn9fw&redirect=true)
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31s3pfuymqvwuzbsud32ife3bqkq&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&bar_color=be3ec1&bar_color_cover=true)](https://spotify-github-profile.kittinanx.com/api/view?uid=29irii69rkv0e6lpia8scn9fw&redirect=true)
 
 <!---
 filippo-cavallo/filippo-cavallo is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
